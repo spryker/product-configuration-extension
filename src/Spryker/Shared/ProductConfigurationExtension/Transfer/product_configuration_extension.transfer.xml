@@ -11,4 +11,10 @@
 
     <transfer name="ProductConfiguratorResponse">
     </transfer>
+
+    <transfer name="ProductConfiguration">
+    </transfer>
+
+    <transfer name="ErrorCollection" strict="true">
+    </transfer>
 </transfers>
